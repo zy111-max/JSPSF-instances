@@ -26,6 +26,7 @@
 - **`status = open`**：上述方法尚未证明最优；表中同时给出目前最强的有效下界 `lower_bound` 与当前最好可行解 `upper_bound`（不将上界称为最优值）。
 - **`Analytical LB`**：基于固定先后关系的资源子集解析下界（与基于固定前驱/后继负载的 Jackson 抢占式单机下界等价），仅依赖输入数据，可在 0.5 秒内完成计算。
 - **`MILP` / `Heuristic`**：`MILP` 表示混合整数线性规划模型求解得到的对偶下界或可行上界；`Heuristic` 表示启发式搜索算法得到的已校验可行上界。
+- **计算口径**：表中的下界、上界与 `optimal`/`open` 状态只来自上述方法，不含约束规划（CP）等其他求解器的结果。因此，部分 `open` 算例可能已由其他方法得到更好的可行解或被证明最优；使用本算例库的文献若采用包含这类结果的参考值，其最好已知解和已证最优算例数可能与本表不同。
 
 ## 柔性设计规则
 
@@ -86,4 +87,4 @@ JSPSF-instances/
 - **`series_C/` (Complex / hard series, 129 instances)**: hard subset excluding rectangular instances that easily reach the machine load bound, with wider per-job flexibility variation (±0.20). Bounds in [`series_C/bounds_C.csv`](series_C/bounds_C.csv) are computed from our analytical lower bound (`Analytical LB`), `MILP`, and `Heuristic` methods: **108 `optimal`**, **21 `open`**.
 - **`series_S/` (Standard series, 161 instances)**: covers all 161 base JSPLIB instances (`abz`, `ft`, `la`, `orb`, `swv`, `ta`, `yn`, excluding `orb07`), with per-job unordered ratios within ±0.05 of the size/shape target. Bounds in [`series_S/bounds_S.csv`](series_S/bounds_S.csv) are computed from `Analytical LB` and `Heuristic` methods: **111 `optimal`**, **50 `open`**.
 
-Entries marked `optimal` satisfy `lower_bound == upper_bound`; entries marked `open` report the strongest proven lower bound and the current best-known feasible makespan together with generic method labels (`lb_method`, `ub_method`). See [`NOTICE.md`](NOTICE.md) for data provenance and attribution.
+Entries marked `optimal` satisfy `lower_bound == upper_bound`; entries marked `open` report the strongest proven lower bound and the current best-known feasible makespan together with generic method labels (`lb_method`, `ub_method`). The tables contain only results of these methods; results of other solvers, such as constraint programming (CP), are not included. Publications that use this suite may therefore report better reference values or more proven optima for some `open` instances. See [`NOTICE.md`](NOTICE.md) for data provenance and attribution.
