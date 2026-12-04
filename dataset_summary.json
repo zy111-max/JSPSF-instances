@@ -1,0 +1,24 @@
+{
+  "repository": "JSPSF-instances",
+  "version": "1.0.0",
+  "total_instances": 290,
+  "series_S": {
+    "instances": 161,
+    "data_files": 483,
+    "optimal": 111,
+    "open": 50,
+    "bounds_file": "series_S/bounds_S.csv"
+  },
+  "series_C": {
+    "instances": 129,
+    "data_files": 387,
+    "optimal": 107,
+    "open": 22,
+    "bounds_file": "series_C/bounds_C.csv"
+  },
+  "formats": [
+    "json",
+    "dat",
+    "txt"
+  ]
+}

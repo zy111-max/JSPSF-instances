@@ -1,0 +1,130 @@
+canonical_id,instance_name,series,operations,lower_bound,upper_bound,status,lb_method,ub_method
+JSPSF2-C001,abz5_SF2C,C,100,868,914,open,Analytical LB,Heuristic
+JSPSF2-C002,abz6_SF2C,C,100,742,742,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C003,abz7_SF2C,C,300,556,556,optimal,Analytical LB,Heuristic
+JSPSF2-C004,abz8_SF2C,C,300,566,566,optimal,Analytical LB,Heuristic
+JSPSF2-C005,abz9_SF2C,C,300,563,563,optimal,Analytical LB,Heuristic
+JSPSF2-C006,ft10_SF2C,C,100,656,682,open,MILP,Heuristic
+JSPSF2-C007,la16_SF2C,C,100,717,717,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C008,la17_SF2C,C,100,683,683,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C009,la18_SF2C,C,100,663,663,optimal,Analytical LB,Heuristic
+JSPSF2-C010,la19_SF2C,C,100,685,685,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C011,la20_SF2C,C,100,756,756,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C012,la21_SF2C,C,150,935,958,open,Analytical LB,Heuristic
+JSPSF2-C013,la22_SF2C,C,150,869,869,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C014,la23_SF2C,C,150,1032,1032,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C015,la24_SF2C,C,150,858,863,open,Analytical LB,Heuristic
+JSPSF2-C016,la25_SF2C,C,150,864,864,optimal,Analytical LB,Heuristic
+JSPSF2-C017,la36_SF2C,C,225,1043,1043,optimal,Analytical LB,Heuristic
+JSPSF2-C018,la37_SF2C,C,225,986,991,open,Analytical LB,Heuristic
+JSPSF2-C019,la38_SF2C,C,225,943,943,optimal,Analytical LB,Heuristic
+JSPSF2-C020,la39_SF2C,C,225,1012,1012,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C021,la40_SF2C,C,225,1027,1027,optimal,Analytical LB,Heuristic
+JSPSF2-C022,orb1_SF2C,C,100,748,776,open,Analytical LB,Heuristic
+JSPSF2-C023,orb2_SF2C,C,100,686,686,optimal,MILP,MILP / Heuristic
+JSPSF2-C024,orb3_SF2C,C,100,746,785,open,Analytical LB,Heuristic
+JSPSF2-C025,orb4_SF2C,C,100,821,824,open,MILP,MILP / Heuristic
+JSPSF2-C026,orb5_SF2C,C,100,716,716,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C027,orb6_SF2C,C,100,715,791,open,Analytical LB,Heuristic
+JSPSF2-C028,orb8_SF2C,C,100,649,660,open,Analytical LB,MILP
+JSPSF2-C029,orb9_SF2C,C,100,770,770,optimal,MILP,MILP
+JSPSF2-C030,orb10_SF2C,C,100,687,687,optimal,MILP,MILP / Heuristic
+JSPSF2-C031,swv1_SF2C,C,200,1219,1219,optimal,Analytical LB,Heuristic
+JSPSF2-C032,swv2_SF2C,C,200,1259,1292,open,Analytical LB,Heuristic
+JSPSF2-C033,swv3_SF2C,C,200,1178,1183,open,Analytical LB,Heuristic
+JSPSF2-C034,swv4_SF2C,C,200,1192,1192,optimal,Analytical LB,Heuristic
+JSPSF2-C035,swv5_SF2C,C,200,1235,1235,optimal,Analytical LB,Heuristic
+JSPSF2-C036,swv6_SF2C,C,300,1276,1304,open,Analytical LB,Heuristic
+JSPSF2-C037,swv7_SF2C,C,300,1128,1190,open,Analytical LB,Heuristic
+JSPSF2-C038,swv8_SF2C,C,300,1361,1365,open,Analytical LB,Heuristic
+JSPSF2-C039,swv9_SF2C,C,300,1363,1363,optimal,Analytical LB,Heuristic
+JSPSF2-C040,swv10_SF2C,C,300,1342,1440,open,Analytical LB,Heuristic
+JSPSF2-C041,swv11_SF2C,C,500,2893,2893,optimal,Analytical LB,Heuristic
+JSPSF2-C042,swv12_SF2C,C,500,2915,2915,optimal,Analytical LB,Heuristic
+JSPSF2-C043,swv13_SF2C,C,500,3013,3013,optimal,Analytical LB,Heuristic
+JSPSF2-C044,swv14_SF2C,C,500,2842,2842,optimal,Analytical LB,Heuristic
+JSPSF2-C045,swv15_SF2C,C,500,2808,2808,optimal,Analytical LB,Heuristic
+JSPSF2-C046,ta1_SF2C,C,225,977,977,optimal,Analytical LB,Heuristic
+JSPSF2-C047,ta2_SF2C,C,225,942,942,optimal,Analytical LB,Heuristic
+JSPSF2-C048,ta3_SF2C,C,225,921,921,optimal,Analytical LB,Heuristic
+JSPSF2-C049,ta4_SF2C,C,225,911,911,optimal,Analytical LB,Heuristic
+JSPSF2-C050,ta5_SF2C,C,225,940,940,optimal,Analytical LB,Heuristic
+JSPSF2-C051,ta6_SF2C,C,225,889,910,open,Analytical LB,Heuristic
+JSPSF2-C052,ta7_SF2C,C,225,935,935,optimal,Analytical LB,Heuristic
+JSPSF2-C053,ta8_SF2C,C,225,963,963,optimal,Analytical LB,Heuristic
+JSPSF2-C054,ta9_SF2C,C,225,982,982,optimal,Analytical LB,Heuristic
+JSPSF2-C055,ta10_SF2C,C,225,911,925,open,Analytical LB,Heuristic
+JSPSF2-C056,ta11_SF2C,C,300,1143,1143,optimal,Analytical LB,Heuristic
+JSPSF2-C057,ta12_SF2C,C,300,1251,1251,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C058,ta13_SF2C,C,300,1178,1178,optimal,Analytical LB,Heuristic
+JSPSF2-C059,ta14_SF2C,C,300,1182,1182,optimal,Analytical LB,MILP / Heuristic
+JSPSF2-C060,ta15_SF2C,C,300,1158,1158,optimal,Analytical LB,Heuristic
+JSPSF2-C061,ta16_SF2C,C,300,1181,1181,optimal,Analytical LB,Heuristic
+JSPSF2-C062,ta17_SF2C,C,300,1257,1257,optimal,Analytical LB,Heuristic
+JSPSF2-C063,ta18_SF2C,C,300,1156,1157,open,Analytical LB,Heuristic
+JSPSF2-C064,ta19_SF2C,C,300,1202,1202,optimal,Analytical LB,Heuristic
+JSPSF2-C065,ta20_SF2C,C,300,1186,1186,optimal,Analytical LB,Heuristic
+JSPSF2-C066,ta21_SF2C,C,400,1217,1217,optimal,Analytical LB,Heuristic
+JSPSF2-C067,ta22_SF2C,C,400,1240,1240,optimal,Analytical LB,Heuristic
+JSPSF2-C068,ta23_SF2C,C,400,1185,1186,open,Analytical LB,Heuristic
+JSPSF2-C069,ta24_SF2C,C,400,1271,1271,optimal,Analytical LB,Heuristic
+JSPSF2-C070,ta25_SF2C,C,400,1256,1256,optimal,Analytical LB,Heuristic
+JSPSF2-C071,ta26_SF2C,C,400,1207,1217,open,Analytical LB,Heuristic
+JSPSF2-C072,ta27_SF2C,C,400,1331,1331,optimal,Analytical LB,Heuristic
+JSPSF2-C073,ta28_SF2C,C,400,1269,1269,optimal,Analytical LB,Heuristic
+JSPSF2-C074,ta29_SF2C,C,400,1267,1267,optimal,Analytical LB,Heuristic
+JSPSF2-C075,ta30_SF2C,C,400,1212,1212,optimal,Analytical LB,Heuristic
+JSPSF2-C076,ta31_SF2C,C,450,1764,1764,optimal,Analytical LB,Heuristic
+JSPSF2-C077,ta32_SF2C,C,450,1774,1774,optimal,Analytical LB,Heuristic
+JSPSF2-C078,ta33_SF2C,C,450,1729,1729,optimal,Analytical LB,Heuristic
+JSPSF2-C079,ta34_SF2C,C,450,1828,1828,optimal,Analytical LB,Heuristic
+JSPSF2-C080,ta35_SF2C,C,450,1752,1752,optimal,Analytical LB,Heuristic
+JSPSF2-C081,ta36_SF2C,C,450,1777,1777,optimal,Analytical LB,Heuristic
+JSPSF2-C082,ta37_SF2C,C,450,1771,1771,optimal,Analytical LB,Heuristic
+JSPSF2-C083,ta38_SF2C,C,450,1673,1673,optimal,Analytical LB,Heuristic
+JSPSF2-C084,ta39_SF2C,C,450,1641,1641,optimal,Analytical LB,Heuristic
+JSPSF2-C085,ta40_SF2C,C,450,1602,1602,optimal,Analytical LB,Heuristic
+JSPSF2-C086,ta41_SF2C,C,600,1830,1830,optimal,Analytical LB,Heuristic
+JSPSF2-C087,ta42_SF2C,C,600,1761,1761,optimal,Analytical LB,Heuristic
+JSPSF2-C088,ta43_SF2C,C,600,1694,1694,optimal,Analytical LB,Heuristic
+JSPSF2-C089,ta44_SF2C,C,600,1787,1787,optimal,Analytical LB,Heuristic
+JSPSF2-C090,ta45_SF2C,C,600,1731,1731,optimal,Analytical LB,Heuristic
+JSPSF2-C091,ta46_SF2C,C,600,1856,1856,optimal,Analytical LB,Heuristic
+JSPSF2-C092,ta47_SF2C,C,600,1690,1690,optimal,Analytical LB,Heuristic
+JSPSF2-C093,ta48_SF2C,C,600,1744,1744,optimal,Analytical LB,Heuristic
+JSPSF2-C094,ta49_SF2C,C,600,1758,1758,optimal,Analytical LB,Heuristic
+JSPSF2-C095,ta50_SF2C,C,600,1680,1680,optimal,Analytical LB,Heuristic
+JSPSF2-C096,ta51_SF2C,C,750,2760,2760,optimal,Analytical LB,Heuristic
+JSPSF2-C097,ta52_SF2C,C,750,2756,2756,optimal,Analytical LB,Heuristic
+JSPSF2-C098,ta53_SF2C,C,750,2717,2717,optimal,Analytical LB,Heuristic
+JSPSF2-C099,ta54_SF2C,C,750,2797,2797,optimal,Analytical LB,Heuristic
+JSPSF2-C100,ta55_SF2C,C,750,2679,2679,optimal,Analytical LB,Heuristic
+JSPSF2-C101,ta56_SF2C,C,750,2781,2781,optimal,Analytical LB,Heuristic
+JSPSF2-C102,ta57_SF2C,C,750,2943,2943,optimal,Analytical LB,Heuristic
+JSPSF2-C103,ta58_SF2C,C,750,2885,2885,optimal,Analytical LB,Heuristic
+JSPSF2-C104,ta59_SF2C,C,750,2655,2655,optimal,Analytical LB,Heuristic
+JSPSF2-C105,ta60_SF2C,C,750,2723,2723,optimal,Analytical LB,Heuristic
+JSPSF2-C106,ta61_SF2C,C,1000,2868,2868,optimal,Analytical LB,Heuristic
+JSPSF2-C107,ta62_SF2C,C,1000,2848,2848,optimal,Analytical LB,Heuristic
+JSPSF2-C108,ta63_SF2C,C,1000,2755,2755,optimal,Analytical LB,Heuristic
+JSPSF2-C109,ta64_SF2C,C,1000,2691,2691,optimal,Analytical LB,Heuristic
+JSPSF2-C110,ta65_SF2C,C,1000,2725,2725,optimal,Analytical LB,Heuristic
+JSPSF2-C111,ta66_SF2C,C,1000,2845,2845,optimal,Analytical LB,Heuristic
+JSPSF2-C112,ta67_SF2C,C,1000,2812,2812,optimal,Analytical LB,Heuristic
+JSPSF2-C113,ta68_SF2C,C,1000,2764,2764,optimal,Analytical LB,Heuristic
+JSPSF2-C114,ta69_SF2C,C,1000,3063,3063,optimal,Analytical LB,Heuristic
+JSPSF2-C115,ta70_SF2C,C,1000,2995,2995,optimal,Analytical LB,Heuristic
+JSPSF2-C116,ta71_SF2C,C,2000,5464,5464,optimal,Analytical LB,Heuristic
+JSPSF2-C117,ta72_SF2C,C,2000,5181,5181,optimal,Analytical LB,Heuristic
+JSPSF2-C118,ta73_SF2C,C,2000,5552,5552,optimal,Analytical LB,Heuristic
+JSPSF2-C119,ta74_SF2C,C,2000,5339,5339,optimal,Analytical LB,Heuristic
+JSPSF2-C120,ta75_SF2C,C,2000,5392,5392,optimal,Analytical LB,Heuristic
+JSPSF2-C121,ta76_SF2C,C,2000,5342,5342,optimal,Analytical LB,Heuristic
+JSPSF2-C122,ta77_SF2C,C,2000,5436,5436,optimal,Analytical LB,Heuristic
+JSPSF2-C123,ta78_SF2C,C,2000,5394,5394,optimal,Analytical LB,Heuristic
+JSPSF2-C124,ta79_SF2C,C,2000,5358,5358,optimal,Analytical LB,Heuristic
+JSPSF2-C125,ta80_SF2C,C,2000,5183,5183,optimal,Analytical LB,Heuristic
+JSPSF2-C126,yn1_SF2C,C,400,694,694,optimal,Analytical LB,Heuristic
+JSPSF2-C127,yn2_SF2C,C,400,713,713,optimal,Analytical LB,Heuristic
+JSPSF2-C128,yn3_SF2C,C,400,680,682,open,Analytical LB,Heuristic
+JSPSF2-C129,yn4_SF2C,C,400,719,719,optimal,Analytical LB,Heuristic
