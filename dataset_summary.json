@@ -12,8 +12,8 @@
   "series_C": {
     "instances": 129,
     "data_files": 387,
-    "optimal": 107,
-    "open": 22,
+    "optimal": 108,
+    "open": 21,
     "bounds_file": "series_C/bounds_C.csv"
   },
   "formats": [

@@ -66,7 +66,7 @@ JSPSF2-C064,ta19_SF2C,C,300,1202,1202,optimal,Analytical LB,Heuristic
 JSPSF2-C065,ta20_SF2C,C,300,1186,1186,optimal,Analytical LB,Heuristic
 JSPSF2-C066,ta21_SF2C,C,400,1217,1217,optimal,Analytical LB,Heuristic
 JSPSF2-C067,ta22_SF2C,C,400,1240,1240,optimal,Analytical LB,Heuristic
-JSPSF2-C068,ta23_SF2C,C,400,1185,1186,open,Analytical LB,Heuristic
+JSPSF2-C068,ta23_SF2C,C,400,1185,1185,optimal,Analytical LB,Heuristic
 JSPSF2-C069,ta24_SF2C,C,400,1271,1271,optimal,Analytical LB,Heuristic
 JSPSF2-C070,ta25_SF2C,C,400,1256,1256,optimal,Analytical LB,Heuristic
 JSPSF2-C071,ta26_SF2C,C,400,1207,1217,open,Analytical LB,Heuristic

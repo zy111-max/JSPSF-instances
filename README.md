@@ -11,9 +11,9 @@
 
 | 系列 | 目录 | 算例数 | 命名示例 | 下界与当前最好解 | 已证最优（`optimal`） | 未证明（`open`） |
 |---|---|---:|---|---|---:|---:|
-| **C 复杂系列** | [`series_C/`](series_C/README.md) | 129 | `abz5_SF2C` | [`series_C/bounds_C.csv`](series_C/bounds_C.csv) | 107 | 22 |
+| **C 复杂系列** | [`series_C/`](series_C/README.md) | 129 | `abz5_SF2C` | [`series_C/bounds_C.csv`](series_C/bounds_C.csv) | 108 | 21 |
 | **S 标准系列** | [`series_S/`](series_S/README.md) | 161 | `abz5_SF2` | [`series_S/bounds_S.csv`](series_S/bounds_S.csv) | 111 | 50 |
-| **合计** | — | **290** | — | — | **218** | **72** |
+| **合计** | — | **290** | — | — | **219** | **71** |
 
 - **[`series_C/`](series_C/README.md)（复杂/困难系列，129 例）**：剔除易达机器负载界的矩形算例（`ft6`、`ft20`、`la1`～`la15`、`la26`～`la35`、`swv16`～`swv20`），扩大顺序决策空间并允许工件间无序比在目标值 ±0.20 内波动。上下界由解析下界（`Analytical LB`）、混合整数线性规划（`MILP`）与启发式算法（`Heuristic`）计算得到。
 - **[`series_S/`](series_S/README.md)（标准系列，161 例）**：覆盖全部 161 个基础 JSPLIB 算例，各工件无序比控制在目标值 ±0.05 内。上下界由解析下界（`Analytical LB`）与启发式算法（`Heuristic`）计算得到。
@@ -83,7 +83,7 @@ JSPSF-instances/
 
 **JSPSF-instances** is a benchmark suite of **290 job shop scheduling with sequencing flexibility (JSPSF) instances**, cleanly organized into two separate series with independent data directories and bound tables (870 data files in JSON, OPL DAT, and TXT formats):
 
-- **`series_C/` (Complex / hard series, 129 instances)**: hard subset excluding rectangular instances that easily reach the machine load bound, with wider per-job flexibility variation (±0.20). Bounds in [`series_C/bounds_C.csv`](series_C/bounds_C.csv) are computed from our analytical lower bound (`Analytical LB`), `MILP`, and `Heuristic` methods: **107 `optimal`**, **22 `open`**.
+- **`series_C/` (Complex / hard series, 129 instances)**: hard subset excluding rectangular instances that easily reach the machine load bound, with wider per-job flexibility variation (±0.20). Bounds in [`series_C/bounds_C.csv`](series_C/bounds_C.csv) are computed from our analytical lower bound (`Analytical LB`), `MILP`, and `Heuristic` methods: **108 `optimal`**, **21 `open`**.
 - **`series_S/` (Standard series, 161 instances)**: covers all 161 base JSPLIB instances (`abz`, `ft`, `la`, `orb`, `swv`, `ta`, `yn`, excluding `orb07`), with per-job unordered ratios within ±0.05 of the size/shape target. Bounds in [`series_S/bounds_S.csv`](series_S/bounds_S.csv) are computed from `Analytical LB` and `Heuristic` methods: **111 `optimal`**, **50 `open`**.
 
 Entries marked `optimal` satisfy `lower_bound == upper_bound`; entries marked `open` report the strongest proven lower bound and the current best-known feasible makespan together with generic method labels (`lb_method`, `ub_method`). See [`NOTICE.md`](NOTICE.md) for data provenance and attribution.
